@@ -1,0 +1,17 @@
+monitor:
+  interval: 10
+  retention_days: 10
+clash:
+  socket: auto
+  api_url: null
+  secret: null
+server:
+  host: 127.0.0.1
+  port: 8787
+alerts:
+  enabled: false
+  daily_limit_mb: 5120
+  upload_limit_mb: 100
+rules:
+  expected_direct: [qq.com, weixin.com, feishu.cn, larksuite.com, bilibili.com, taobao.com, jd.com]
+  expected_proxy: [openai.com, chatgpt.com, github.com, google.com]

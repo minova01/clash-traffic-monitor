@@ -1,0 +1,7 @@
+config.yaml
+*.db*
+*.log
+*.plist
+__pycache__/
+.venv/
+.DS_Store

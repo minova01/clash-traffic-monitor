@@ -1,0 +1,10 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>流量监测 · Clash Traffic Monitor</title><link rel="stylesheet" href="style.css">
+<header><strong><i>∿</i> Clash Traffic Monitor</strong><span id="state"></span></header>
+<main><div class="line"><h1>流量概览</h1><select id="period" aria-label="统计周期"><option value="hour">最近 1 小时</option><option value="today">今天</option><option value="7d">最近 7 天</option><option value="all">全部记录</option></select></div>
+<div id="alerts" role="status"></div><section id="metrics"></section>
+<div class="line"><h2>代理流量趋势</h2><small id="step"></small></div>
+<canvas aria-label="代理上传下载趋势" role="img"></canvas>
+<div class="line"><h2>流量明细</h2><select id="route" aria-label="线路"><option>代理</option><option>直连</option><option>全部</option><option>分流异常</option></select></div>
+<div class="line"><nav><button aria-pressed="true">按应用</button><button aria-pressed="false">按域名</button></nav><input type="search" placeholder="搜索应用或域名" aria-label="搜索应用或域名"></div>
+<div id="table"></div><footer></footer></main><script src="app.js"></script></html>
